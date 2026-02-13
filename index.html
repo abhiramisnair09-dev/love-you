@@ -1,0 +1,41 @@
+`;
+};
+
+function moveHeart(){
+let maxX=content.clientWidth-50;
+let maxY=content.clientHeight-100;
+
+heart.style.left=Math.random()*maxX+"px";
+heart.style.top=Math.random()*maxY+"px";
+
+setTimeout(moveHeart,800);
+}
+}
+
+</script>
+
+</body>
+</html>
+heart.onclick=function(){
+content.innerHTML=`
+<h2>You Caught My Heart 😍💖</h2>
+<button onclick="startGame()">Play Again</button>
+<button onclick="showResult()">⬅ Back</button>
+`;
+};
+
+function moveHeart(){
+let maxX=content.clientWidth-50;
+let maxY=content.clientHeight-100;
+
+heart.style.left=Math.random()*maxX+"px";
+heart.style.top=Math.random()*maxY+"px";
+
+setTimeout(moveHeart,800);
+}
+}
+
+</script>
+
+</body>
+</html>
